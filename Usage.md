@@ -13,4 +13,4 @@ This example will scale a part to the Vector3 Specified and will scale it at the
 
 it Looks like this.
 
-https://streamable.com/jc4hd0[Example.]
+https://streamable.com/jc4hd0
