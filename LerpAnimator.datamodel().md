@@ -1,4 +1,5 @@
 LerpAnimator.datamodel() creates a data model, which can be edited in a variety of ways, to then be used in an animation.
+
           --[[ \\ SETTERS // ]]--
 
 
