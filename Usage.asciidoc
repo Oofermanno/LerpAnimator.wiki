@@ -3,11 +3,7 @@ LerpAnimator has many use cases, you can use it to Lerp C0's, CFrame's, and Vect
 
 To use LerpAnimator, It's very simple! Just start out by requiring the module and creating a data model like such example below.
 
-`
-local Animator = require(game:GetService("ServerScriptService").Animator)
-local presets = Animator:loadPresets()
-local datamodel = Animator.datamodel()
-`
+
 
 After this, You will want to either directly type your properties out inside of a table inside of the parenthesis, or you can take advantage of its OOP ( Object Oriented Programming) that LerpAnimator Possesses, Examples are as follows.
 
