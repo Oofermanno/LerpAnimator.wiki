@@ -20,8 +20,6 @@ datamodel:setValue(Vector3.new(5.968,5.968,5.857))
 datamodel:setPart(workspace.Part)
 datamodel:setSpeed(presets.Smooth)
 datamodel:setWeldStatus(false)
-
-
 `
 
 That example will scale a part to the Vector3 Specified and will scale it at the preset Speed Smooth which is (0.01)
