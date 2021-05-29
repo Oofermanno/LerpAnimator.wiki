@@ -1,5 +1,4 @@
-LerpAnimator.datamodel() is a function that allows you to create a data model to which you can apply properties and then run with LerpAnimator.new() to play an animation, data models have many sub-functions, which shall be described underneath.
-
+LerpAnimator.datamodel() creates a data model, which can be edited in a variety of ways, to then be used in an animation.
           --[[ \\ SETTERS // ]]--
 
 
